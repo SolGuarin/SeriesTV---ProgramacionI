@@ -18,7 +18,7 @@ public class Formulario extends javax.swing.JFrame {
     public Formulario() {
         initComponents();
         // 1. Cargar la imagen
-        ImageIcon imagenOriginal = new ImageIcon("/Users/enidsolenyguarinquintero/Documents/politecnico/PROGRAMACION I/SeriesTv/src/main/java/co/edu/poli/seriestv/logoNetflix.png");
+        ImageIcon imagenOriginal = new ImageIcon(getClass().getResource("/logoNetflix.png"));
 
         // 2. Redimensionar la imagen para que se ajuste al tamaño del JLabel
         Image imagenRedimensionada = imagenOriginal.getImage().getScaledInstance(lblLogo.getWidth(), lblLogo.getHeight(), Image.SCALE_SMOOTH);
@@ -40,7 +40,7 @@ public class Formulario extends javax.swing.JFrame {
     txtSinopsis.setText("");
 
     // Limpiar el ComboBox (opcional, para que vuelva a la primera opción)
-    cboGenero.setSelectedIndex(1);
+    cboGenero.setSelectedIndex(0);
 }
 
     /**
