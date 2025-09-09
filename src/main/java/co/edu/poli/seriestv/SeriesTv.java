@@ -11,6 +11,8 @@ package co.edu.poli.seriestv;
 public class SeriesTv {
 
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        Formulario principal = new Formulario();
+        principal.setVisible(true);
+        principal.setLocationRelativeTo(null);
     }
 }
